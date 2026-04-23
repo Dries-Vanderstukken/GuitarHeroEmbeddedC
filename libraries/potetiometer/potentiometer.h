@@ -1,0 +1,2 @@
+void initADC();
+int readADC();

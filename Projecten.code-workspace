@@ -1,0 +1,25 @@
+{
+	"folders": [
+		{
+			"name": "Morse-Trainer",
+			"path": "Morse-Trainer"
+		},
+		{
+			"name": "Simon says",
+			"path": "Simon says"
+		},
+		{
+			"name": "Nim",
+			"path": "Nim"
+		},
+		{
+			"name": "Guitar Hero",
+			"path": "Guitar Hero"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stdlib.h": "c"
+		}
+	}
+}
